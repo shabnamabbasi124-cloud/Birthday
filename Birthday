@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday!</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>🎉 Happy Birthday, [Name]! 🎉</h1>
+    <img src="cake.png" alt="Birthday Cake" class="cake" />
+    <p class="message">Wishing you a day filled with love, joy, and cake! 🍰</p>
+    <button onclick="showSurprise()">Click for Surprise</button>
+    <div class="surprise" id="surprise">
+      🎁 🎈 🎊 Surprise! You are amazing and loved! 🎊 🎈 🎁
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
